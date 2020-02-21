@@ -15,7 +15,7 @@ if not CodexDB.questiePatchVersion or not CodexDB.questiePatchVersion.unit then
    print('-- The Questie patch is not loaded and the results will be inaccurate.')
    print('-- Please disable MergeQuestieToCodexDB before you run the script.')
 else
-   print('-- Questie patch for units: ', CodexDB.questiePatchVersion.unit)
+   print('-- Questie patch for units: ' .. CodexDB.questiePatchVersion.unit)
 end
 
 print('unitsWithoutCoords = {')
