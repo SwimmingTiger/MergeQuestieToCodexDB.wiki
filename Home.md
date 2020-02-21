@@ -3,6 +3,9 @@ Welcome to the MergeQuestieToCodexDB wiki!
 Run codes in [WowLua](https://www.curseforge.com/wow/addons/wowlua).
 
 # List units that exist but have no coordinates
+
+Disable `MergeQuestieToCodexDB` before you run the code.
+
 ```
 WowLuaFrameOutput:EnableMouse(true)
 WowLuaFrameOutput:SetTextCopyable(true)
