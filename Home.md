@@ -11,6 +11,11 @@ WowLuaFrameOutput:EnableMouse(true)
 WowLuaFrameOutput:SetTextCopyable(true)
 WowLuaFrameOutput:Clear()
 
+if not CodexDB.questiePatchVersion.unit then
+   print('The Questie patch is not loaded and the results will be inaccurate.')
+   print('Please disable MergeQuestieToCodexDB before you run the script.')
+end
+
 for i, v in pairs(CodexDB.units.data) do
    if not v.coords   or #v.coords == 0 then
       print(i)
