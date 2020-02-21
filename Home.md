@@ -17,8 +17,8 @@ if not CodexDB.questiePatchVersion.unit then
 end
 
 for i, v in pairs(CodexDB.units.data) do
-   if not v.coords   or #v.coords == 0 then
-      print(i)
+   if not v.coords or #v.coords == 0 then
+      print('https://classic.wowhead.com/npc='..i)
    end
 end
 ```
